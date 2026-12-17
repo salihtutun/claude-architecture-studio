@@ -160,3 +160,8 @@ When manually adjusting node structures, this is the layout structure stored in 
 - **Backend**: Node.js, TypeScript, Express, WebSockets (`ws`), `@modelcontextprotocol/sdk`.
 - **Frontend**: React, TypeScript, Vite, [@xyflow/react](https://reactflow.dev/) (React Flow), Lucide React, HTML-to-Image.
 - **Styling**: Premium Vanilla CSS.
+
+---
+
+> Maintained by [Salih Tutun, PhD](https://github.com/salihtutun) · [Cobsmind](https://cobsmind.com/en/) · [WashU Olin](https://olin.wustl.edu)
+
